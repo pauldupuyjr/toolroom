@@ -2,7 +2,7 @@
 
 Configure, run, and measure multi-model coding work.
 
-| Word | Meaning |
+| Term | Meaning |
 |---|---|
 | Jig | How work is built: roles, their models, and their order |
 | Gauge | How work is judged: reviewers, their models, and their rules |
